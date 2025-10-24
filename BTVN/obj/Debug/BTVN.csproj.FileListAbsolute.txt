@@ -1,0 +1,8 @@
+G:\Lap Trinh .NET\BTVN\BTVN\bin\Debug\BTVN.exe.config
+G:\Lap Trinh .NET\BTVN\BTVN\bin\Debug\BTVN.exe
+G:\Lap Trinh .NET\BTVN\BTVN\bin\Debug\BTVN.pdb
+G:\Lap Trinh .NET\BTVN\BTVN\obj\Debug\BTVN.csproj.AssemblyReference.cache
+G:\Lap Trinh .NET\BTVN\BTVN\obj\Debug\BTVN.csproj.CoreCompileInputs.cache
+G:\Lap Trinh .NET\BTVN\BTVN\obj\Debug\BTVN.exe
+G:\Lap Trinh .NET\BTVN\BTVN\obj\Debug\BTVN.pdb
+G:\Lap Trinh .NET\BTVN\BTVN\obj\Debug\BTVN.exe.config
